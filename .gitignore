@@ -1,0 +1,39 @@
+./backend/.env
+./backend/.env.local
+./backend/.env.*.local
+
+# Logs
+./backend/logs
+./backend/*.log
+./backend/npm-debug.log*
+# Dependencies
+./backend//node_modules
+
+# Build
+./backend//dist
+./backend//build
+
+# Cache
+./backend/.npm
+./backend/.eslintcache 
+
+
+
+./frontend/.env
+./frontend/.env.local
+./frontend/.env.*.local
+
+# Logs
+./frontend/logs
+./frontend/*.log
+./frontend/npm-debug.log*
+# Dependencies
+./frontend//node_modules
+
+# Build
+./frontend//dist
+./frontend//build
+
+# Cache
+./frontend/.npm
+./frontend/.eslintcache 
